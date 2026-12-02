@@ -31,7 +31,7 @@ jobs:
       - uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: prefix-dev/rattler-build
-          tag: 'v0.80.0'
+          tag: 'v0.81.0'
 
       - run: |
           rattler-build build \
@@ -70,14 +70,14 @@ jobs:
       - run: rm C:/Strawberry/perl/bin -rf
         shell: bash
 
-      - uses: TheMrMilchmann/setup-msvc-dev@v4.1.0
+      - uses: TheMrMilchmann/setup-msvc-dev@v4.1.1
         with:
           arch: ${{ runner.arch == 'ARM64' && 'arm64' || 'x64' }}
 
       - uses: jaxxstorm/action-install-gh-release@v4.0.0
         with:
           repo: prefix-dev/rattler-build
-          tag: 'v0.80.0'
+          tag: 'v0.81.0'
 
       - run: |
           rattler-build build \
