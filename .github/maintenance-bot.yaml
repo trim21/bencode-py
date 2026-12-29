@@ -24,7 +24,8 @@ pull_request_rules:
           - created-at <= 24h ago
       - base == master
       - check[test-pass] == success
-      - check[mypy] == success
+      - check[ty] == success
+      - check[pyright] == success
       - check[pre-commit] == success
     actions:
       queue:

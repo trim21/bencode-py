@@ -9,7 +9,7 @@ on:
       - master
 
 jobs:
-  mypy:
+  ty:
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
@@ -23,11 +23,23 @@ jobs:
           activate-environment: 'true'
 
       - run: uv sync --dev --no-install-project
+      - run: ty check . --output-format=github
 
-      - uses: liskin/gh-problem-matcher-wrap@v4
+  pyright:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
         with:
-          linters: mypy
-          run: mypy --show-column-numbers src/
+          python-version: '3.13'
+
+      - uses: astral-sh/setup-uv@v10.4.2
+
+      - run: uv sync --dev --no-install-project
+      - uses: jakebailey/pyright-action@v3.0.2
+        with:
+          version: '1.1.414'
 
   pre-commit:
     runs-on: ubuntu-26.04

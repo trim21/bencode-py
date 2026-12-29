@@ -6,7 +6,7 @@
 - Preserve the core library invariants: decode bencode string values as `bytes`, not `str`; reject malformed integers and byte lengths; keep dictionary keys sorted and reject duplicates.
 
 ## Code Style
-- Python targets 3.10 and follows the Black, Ruff, and strict mypy configuration in `pyproject.toml`. Keep Python type annotations explicit and match existing exception types.
+- Python targets 3.10 and follows the Black, Ruff, ty, and pyright configuration in `pyproject.toml`. Keep Python type annotations explicit and match existing exception types.
 - Native code is C++20 with nanobind, fmt, and Meson. Follow the existing direct parsing and error handling style instead of introducing parallel code paths for the same rule.
 - Keep the public API surface stable unless the task explicitly changes it: `bencode`, `bdecode`, `BencodeEncodeError`, `BencodeDecodeError`, and `COMPILED`.
 
