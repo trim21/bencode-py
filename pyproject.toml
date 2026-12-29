@@ -49,9 +49,9 @@ dev = [
   'meson[ninja]==1.13.1; implementation_name == "cpython"',
   'ty==1.5.0',
   'pytest==9.2.0',
-  'pytest-codspeed==5.0.4; implementation_name == "cpython"',
+  'pytest-codspeed==5.1.0; implementation_name == "cpython"',
   'pytest-cov==7.1.0',
-  'pytest-github-actions-annotate-failures==0.4.2',
+  'pytest-github-actions-annotate-failures==0.4.3',
 ]
 
 [tool.pdm.build]
