@@ -19,7 +19,7 @@ repos:
         language: python
         # Optional extra validations from SchemaStore:
         additional_dependencies:
-          - 'validate-pyproject-schema-store[all]==2026.12.27'
+          - 'validate-pyproject-schema-store[all]==2026.12.29'
         args:
           - --disable
           - ruff
